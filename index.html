@@ -1,174 +1,129 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mountain Interior Decor | Modern Living</title>
-    <meta name="description" content="Premium interior decor services including 60x60 ceilings, gypsum boards, PVC wall panels, and PVC flooring.">
-    <!-- Google Fonts -->
+    <title>FDS - Premium Home Services | خدمات منزلية سريعة</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
-    <!-- FontAwesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Tajawal:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
-
-    <!-- Navigation -->
-    <nav class="navbar hidden-element">
+    <nav class="navbar">
         <div class="logo">
-            <span class="logo-text">Mountain <span class="highlight">Decor</span></span>
+            <span class="logo-en">F D S</span>
+            <span class="logo-ar">خدمات منزلية سريعة</span>
         </div>
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#gallery">Gallery</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        <a href="#contact" class="btn-primary nav-btn">Get a Quote</a>
+        <div class="nav-links">
+            <a href="#services">Services</a>
+            <a href="#transport">Transport</a>
+            <a href="#pricing">Pricing</a>
+            <button class="nav-btn">Login</button>
+        </div>
     </nav>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="parallax-bg" style="background-image: url('assets/images/hero_interior_1772216843790.png');"></div>
+    <section class="hero" id="hero">
         <div class="hero-overlay"></div>
         <div class="hero-content">
-            <h1 class="reveal-text">Elevate Your Space</h1>
-            <p class="reveal-text delay-1">Premium Interior Decor & Modern Living Solutions</p>
-            <div class="hero-buttons reveal-text delay-2">
-                <a href="#services" class="btn-primary">Explore Services</a>
-                <a href="#gallery" class="btn-secondary">View Gallery <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-        </div>
-        <div class="scroll-indicator">
-            <div class="mouse">
-                <div class="wheel"></div>
-            </div>
-            <p>Scroll Down</p>
+            <h1 class="hero-title">Elevate Your Living Space</h1>
+            <p class="hero-subtitle">Verified Staff | Same-Day Service | Trusted by Riyadh Families</p>
+            <button class="cta-button glow-hover" onclick="openBookingFlow()">Book Cleaning Now</button>
         </div>
     </section>
-
-    <!-- Services Section -->
-    <section id="services" class="services-section">
-        <div class="container">
-            <div class="section-header hidden-element fade-up">
-                <h2 class="glow-text">Our Expertise</h2>
-                <p>Jadid qisam ki sajawat, premium materials kay sath.</p>
+    <section class="services reveal" id="services">
+        <h2 class="section-title">Our Premium Services</h2>
+        <div class="cards-container">
+            <div class="card glass">
+                <h3>Standard Cleaning</h3>
+                <p>Perfect for regular upkeep and maintaining a pristine home environment.</p>
             </div>
-
-            <div class="services-grid">
-                <!-- Service 1 -->
-                <div class="service-card hidden-element fade-up delay-1">
-                    <div class="card-image">
-                        <img src="assets/images/false_ceiling_1772216857977.png" alt="False Ceilings">
-                        <div class="glass-overlay"></div>
-                    </div>
-                    <div class="card-content">
-                        <div class="icon-box"><i class="fa-solid fa-cubes"></i></div>
-                        <h3>Modern Ceilings</h3>
-                        <p>60x60 panels, seamless gypsum boards, and customized false ceilings with ambient LED lighting integration.</p>
-                        <a href="#" class="btn-text">Learn More <i class="fa-solid fa-chevron-right"></i></a>
-                    </div>
-                </div>
-
-                <!-- Service 2 -->
-                <div class="service-card hidden-element fade-up delay-2">
-                    <div class="card-image">
-                        <img src="assets/images/pvc_wall_panel_1772216908137.png" alt="PVC Wall Panels">
-                        <div class="glass-overlay"></div>
-                    </div>
-                    <div class="card-content">
-                        <div class="icon-box"><i class="fa-solid fa-layer-group"></i></div>
-                        <h3>PVC Wall Panels</h3>
-                        <p>High-end fluted panels, elegant wooden textures, and durable PVC wall solutions for an ultra-modern aesthetic.</p>
-                        <a href="#" class="btn-text">Learn More <i class="fa-solid fa-chevron-right"></i></a>
-                    </div>
-                </div>
-
-                <!-- Service 3 -->
-                <div class="service-card hidden-element fade-up delay-3">
-                    <div class="card-image">
-                        <img src="assets/images/pvc_floor_1772216931037.png" alt="PVC Floors">
-                        <div class="glass-overlay"></div>
-                    </div>
-                    <div class="card-content">
-                        <div class="icon-box"><i class="fa-brands fa-mandalorian"></i></div>
-                        <h3>Vinyl Flooring</h3>
-                        <p>Seamless, water-resistant, and luxurious PVC vinyl plank flooring providing the perfect foundation for your room.</p>
-                        <a href="#" class="btn-text">Learn More <i class="fa-solid fa-chevron-right"></i></a>
-                    </div>
-                </div>
+            <div class="card glass featured">
+                <div class="badge pulse-glow">Recommended 2 Cleaners</div>
+                <h3>Deep Cleaning</h3>
+                <p>Comprehensive detailing for every corner of your home.</p>
+            </div>
+            <div class="card glass">
+                <h3>Move-in Cleaning</h3>
+                <p>Start fresh in your new home with our specialized deep clean.</p>
+            </div>
+        </div>
+    </section>
+    <section class="pricing reveal" id="pricing">
+        <h2 class="section-title">Transparent Pricing</h2>
+        <div class="cards-container">
+            <div class="pricing-card card border-glow">
+                <h3>Standard</h3>
+                <div class="price">149 SAR</div>
+                <p>4 Hours • 1 Cleaner</p>
+                <button class="book-btn">Select</button>
+            </div>
+            <div class="pricing-card card vip-plan">
+                <div class="badge">Most Booked</div>
+                <h3>Deep Cleaning</h3>
+                <div class="price">249 SAR</div>
+                <p>Upto 6 Hours • 2 Cleaners</p>
+                <button class="book-btn">Select</button>
+            </div>
+            <div class="pricing-card card">
+                <h3>Gold Plan / VIP</h3>
+                <div class="price">Custom</div>
+                <p>Recurring Weekly/Bi-weekly</p>
+                <button class="book-btn">Inquire</button>
             </div>
         </div>
     </section>
 
-    <!-- Experience / Stats Section -->
-    <section class="stats-section">
-        <div class="container stats-grid">
-            <div class="stat-item hidden-element zoom-in">
-                <h3 class="counter" data-target="150">0</h3>
-                <p>Projects Completed</p>
+    <section class="transport reveal" id="transport">
+        <h2 class="section-title">Luxury Transport</h2>
+        <div class="transport-container">
+            <div class="transport-content glass">
+                <h3>Executive Chauffeur Service</h3>
+                <p>Experience the ultimate in comfort and reliability with our premium fleet. Equipped for your
+                    productivity and relaxation.</p>
+                <div class="transport-features">
+                    <div class="t-feature"><span>🛡️</span> Professionally Trained Drivers</div>
+                    <div class="t-feature"><span>💺</span> Premium Leather Interiors</div>
+                    <div class="t-feature"><span>⚡</span> Complimentary Wi-Fi & Charging</div>
+                </div>
+                <button class="cta-button glow-hover" onclick="openBookingFlow()">Book a Ride</button>
             </div>
-            <div class="stat-item hidden-element zoom-in delay-1">
-                <h3 class="counter" data-target="100">0</h3>
-                <p>Happy Clients</p>
-            </div>
-            <div class="stat-item hidden-element zoom-in delay-2">
-                <h3 class="counter" data-target="5">0</h3>
-                <p>Years Experience</p>
+            <div class="transport-image-wrapper">
+                <div class="image-glow"></div>
+                <img src="assets/transport-bg.png" alt="Luxury Executive Van" class="transport-image">
             </div>
         </div>
     </section>
 
-    <!-- Call to Action -->
-    <section id="contact" class="cta-section">
-        <div class="cta-container hidden-element fade-up">
-            <div class="cta-glass">
-                <h2>Transform Your Space Today</h2>
-                <p>Contact us for a free consultation and bring the modern mountain aesthetic to your home.</p>
-                <div class="cta-buttons">
-                    <a href="https://wa.me/1234567890" class="btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a>
-                    <a href="tel:+1234567890" class="btn-secondary"><i class="fa-solid fa-phone"></i> Call Now</a>
+    <div class="booking-modal" id="bookingModal">
+        <div class="modal-content glass">
+            <span class="close-btn" onclick="closeBookingFlow()">&times;</span>
+            <h2>Book Your Service</h2>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <div class="step active" id="step1">
+                <h3>Select Cleaners</h3>
+                <div class="cleaner-selection">
+                    <div class="cleaner-card" onclick="selectCleaner(1, this)">1 Cleaner</div>
+                    <div class="cleaner-card" onclick="selectCleaner(2, this)">2 Cleaners</div>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <div class="container footer-content hidden-element fade-up">
-            <div class="footer-brand">
-                <span class="logo-text">Mountain <span class="highlight">Decor</span></span>
-                <p>Redefining luxury and comfort through modern interior design solutions.</p>
-                <div class="social-links">
-                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
-                </div>
-            </div>
-            <div class="footer-links">
-                <h4>Quick Links</h4>
-                <ul>
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#gallery">Gallery</a></li>
-                </ul>
-            </div>
-            <div class="footer-contact">
-                <h4>Contact Us</h4>
-                <p><i class="fa-solid fa-location-dot"></i> 123 Decor Street, City</p>
-                <p><i class="fa-solid fa-envelope"></i> info@mountaindecor.com</p>
-                <p><i class="fa-solid fa-phone"></i> +1 234 567 890</p>
+            <div class="step" id="step2">
+                <h3>Select Date</h3>
+                <input type="date" class="date-input">
+                <button class="cta-button" style="margin-top: 20px;" onclick="finishBooking()">Confirm Booking</button>
             </div>
         </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 Mountain Interior Decor. All Rights Reserved.</p>
-        </div>
-    </footer>
-
-    <!-- Custom JS -->
+    </div>
+    <div class="floating-actions">
+        <button class="action-btn emergency-btn">Emergency Service</button>
+        <button class="action-btn whatsapp-btn">WhatsApp</button>
+    </div>
     <script src="script.js"></script>
 </body>
+
 </html>
